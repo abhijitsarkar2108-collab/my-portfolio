@@ -23,6 +23,10 @@
     {
       "name": "Video Editing",
       "description": "Professional video editing, transitions, effects and storytelling."
+    },
+    {
+      "name": "AI Video Generation",
+      "description": "Creating realistic AI-generated videos using modern AI tools."
     }
   ],
   "items": [],
