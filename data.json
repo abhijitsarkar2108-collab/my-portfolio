@@ -29,6 +29,17 @@
       "description": "Creating realistic AI-generated videos using modern AI tools."
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "05feae1a-da46-4442-ab89-1f2fe19c030f",
+      "title": "Fruit Puzzle Game",
+      "description": "It's a Fruit Puzzle Game ",
+      "type": "link",
+      "url": "https://abhijitsarkar2108-collab.github.io/new-game/",
+      "category": "Game",
+      "fileName": "",
+      "featured": false
+    }
+  ],
   "socials": []
 }
