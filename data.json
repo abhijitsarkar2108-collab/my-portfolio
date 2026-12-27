@@ -4,8 +4,8 @@
     "role": "Digital Creator • Developer • Technology Explorer",
     "bio": "I enjoy learning, experimenting and building useful digital experiences. Explore my projects, skills and selected work below.",
     "location": "India",
-    "email": "",
-    "avatar": ""
+    "email": "abhijitsarkar2108@gmail.com",
+    "avatar": "https://raw.githubusercontent.com/abhijitsarkar2108-collab/my-portfolio/main/uploads/profile-1798390513764-1000116236.jpg"
   },
   "skills": [
     {
@@ -21,25 +21,6 @@
       "description": "Designing clean and intuitive digital interfaces."
     }
   ],
-  "items": [
-    {
-      "id": "demo-1",
-      "title": "Echo Finance",
-      "description": "A personal finance tracker project.",
-      "type": "link",
-      "url": "https://github.com/",
-      "category": "Web App",
-      "featured": true
-    },
-    {
-      "id": "demo-2",
-      "title": "ABHI AI",
-      "description": "A personal AI assistant project concept.",
-      "type": "link",
-      "url": "https://github.com/",
-      "category": "AI Project",
-      "featured": true
-    }
-  ],
+  "items": [],
   "socials": []
 }
