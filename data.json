@@ -5,7 +5,7 @@
     "bio": "I enjoy learning, experimenting and building useful digital experiences. Explore my projects, skills and selected work below.",
     "location": "India",
     "email": "abhijitsarkar2108@gmail.com",
-    "avatar": "https://raw.githubusercontent.com/abhijitsarkar2108-collab/my-portfolio/main/uploads/profile-1798390513764-1000116236.jpg"
+    "avatar": "https://raw.githubusercontent.com/abhijitsarkar2108-collab/my-portfolio/main/uploads/profile-1798390517529-1000116236.jpg"
   },
   "skills": [
     {
@@ -19,6 +19,10 @@
     {
       "name": "UI / UX Design",
       "description": "Designing clean and intuitive digital interfaces."
+    },
+    {
+      "name": "Video Editing",
+      "description": "Professional video editing, transitions, effects and storytelling."
     }
   ],
   "items": [],
