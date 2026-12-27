@@ -39,15 +39,6 @@
       "url": "https://github.com/",
       "category": "AI Project",
       "featured": true
-    },
-    {
-      "id": "demo-3",
-      "title": "PromptVault",
-      "description": "A collection and workspace for useful AI prompts.",
-      "type": "link",
-      "url": "https://github.com/",
-      "category": "Web Project",
-      "featured": false
     }
   ],
   "socials": []
