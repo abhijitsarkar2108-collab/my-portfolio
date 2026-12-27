@@ -31,6 +31,16 @@
   ],
   "items": [
     {
+      "id": "369f17d2-9de6-4790-b8e2-850056af8b01",
+      "title": "Money management ",
+      "description": "It's a money management site",
+      "type": "link",
+      "url": "https://abhijitsarkar2108-collab.github.io/Money-management/",
+      "category": "Website",
+      "fileName": "",
+      "featured": false
+    },
+    {
       "id": "05feae1a-da46-4442-ab89-1f2fe19c030f",
       "title": "Fruit Puzzle Game",
       "description": "It's a Fruit Puzzle Game ",
