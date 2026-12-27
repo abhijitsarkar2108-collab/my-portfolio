@@ -27,6 +27,10 @@
     {
       "name": "AI Video Generation",
       "description": "Creating realistic AI-generated videos using modern AI tools."
+    },
+    {
+      "name": "Prompt Engineering",
+      "description": "Creating realistic AI-generated videos using modern AI tools."
     }
   ],
   "items": [
